@@ -1,0 +1,5 @@
+{
+  "name": "Info Loker",
+  "description": "A modern job portal application allowing users to search for jobs, view details, and apply via WhatsApp. Integrated with Supabase.",
+  "requestFramePermissions": []
+}
